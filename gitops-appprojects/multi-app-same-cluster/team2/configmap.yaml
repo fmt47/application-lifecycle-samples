@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: multi-app-team2
+data:
+  team: team2
+  message: "multi-application same-cluster test data for team2"
